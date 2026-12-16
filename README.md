@@ -1,12 +1,15 @@
-# Proyecto: Dimetu Joyas Maternarles 💎
-Este es un proyecto desarrollado durante el primer curso de DAM.
+# Dimetu Joyas Maternales 💎
 
-### 🚀 Tecnologías utilizadas
-* **Lenguaje:** Java 
-* **Base de datos:** SQL
-* **Entorno:** Visual Studio Code
+Catálogo web de joyería artesanal maternal, desarrollado durante el primer curso de DAM. Proyecto real de mi propia marca: [ver catálogo en vivo](https://alejandrasanchezfranco.github.io/Dimetu_Joyas_Maternales/) · [@dimetu_joyas_maternales](https://www.instagram.com/dimetu_joyas_maternales/)
 
-### 🛠️ Funcionalidades
-* Gestión de inventario de productos.
-* Control de pedidos de joyería personalizada.
-* Se trata de un catálogo visualmente atractivo con la información básica de los productos.
+## Tecnologías
+
+- **Symfony** (PHP) con plantillas **Twig**
+- **SQL** para la base de datos de productos y pedidos
+- HTML y CSS
+
+## Funcionalidades
+
+- Catálogo visual de productos con su información básica
+- Gestión de inventario de productos
+- Control de pedidos de joyería personalizada
